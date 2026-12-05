@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How passkeys stop phishing and what to check before switching | Digital Hostage Media</title>
+  <meta name="description" content="Passkeys can protect a sign-in from imitation websites. Check how your accounts recover access before you make the switch.">
+  <link rel="canonical" href="https://digitalhostagemedia.com/articles/passkeys-and-account-recovery">
+  <meta property="og:title" content="How passkeys stop phishing and what to check before switching | Digital Hostage Media">
+  <meta property="og:description" content="Passkeys can protect a sign-in from imitation websites. Check how your accounts recover access before you make the switch.">
+  <meta property="og:url" content="https://digitalhostagemedia.com/articles/passkeys-and-account-recovery">
+  <meta property="og:site_name" content="Digital Hostage Media">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://digitalhostagemedia.com/#publisher",
+      "name": "Digital Hostage Media",
+      "url": "https://digitalhostagemedia.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://digitalhostagemedia.com/#website",
+      "name": "Digital Hostage Media",
+      "url": "https://digitalhostagemedia.com/",
+      "publisher": {
+        "@id": "https://digitalhostagemedia.com/#publisher"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "How passkeys stop phishing and what to check before switching",
+      "description": "Passkeys can protect a sign-in from imitation websites. Check how your accounts recover access before you make the switch.",
+      "mainEntityOfPage": "https://digitalhostagemedia.com/articles/passkeys-and-account-recovery",
+      "url": "https://digitalhostagemedia.com/articles/passkeys-and-account-recovery",
+      "author": {
+        "@id": "https://digitalhostagemedia.com/#publisher"
+      },
+      "publisher": {
+        "@id": "https://digitalhostagemedia.com/#publisher"
+      },
+      "datePublished": "2026-12-04",
+      "inLanguage": "en",
+      "citation": [
+        "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf",
+        "https://www.w3.org/TR/webauthn-2/"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="../">Digital Hostage Media</a>
+    <nav aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../articles" class="active-section">Articles</a>
+      <a href="../book">The Book</a>
+      <a href="../resources">Resources</a>
+      <a href="../newsletter">Newsletter</a>
+      <a href="../about">About</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+<article class="prose">
+  <p class="back"><a href="../articles">All articles</a></p>
+  <p class="eyebrow">Cybersecurity guide</p>
+  <h1>How passkeys stop phishing and what to check before switching</h1>
+  <p class="lede">Passkeys can protect a sign-in from imitation websites. Check how your accounts recover access before you make the switch.</p>
+  <p class="byline">By Digital Hostage Media · Prepared with AI-assisted drafting · <time datetime="2026-12-04">December 4, 2026</time></p>
+  <p>When a website asks you to set up a passkey, it is asking whether your device or password manager can handle part of the sign-in for you. The payoff is that a lookalike website cannot capture a reusable password from a passkey sign-in. The trade-off is that you need to know how you will get back into your account if you replace or lose the device you use today.</p>
+<h2>Why the website address matters</h2>
+<p>With a password, you can type the same secret into the real sign-in page or into a convincing copy. Many one-time codes can also be entered at the wrong site. With a WebAuthn passkey, the browser and authenticator bind the credential to the legitimate service. The service keeps a public key, and the authenticator uses the corresponding private key to prove possession. A lookalike domain cannot ask the browser to use the real service’s passkey as if it were the real site. NIST calls this verifier name binding and identifies WebAuthn as an example of phishing-resistant authentication.</p>
+<p>A fingerprint, face scan or device PIN can authorize the authenticator to use the credential. The website receives cryptographic proof from the authenticator instead of your fingerprint or face scan. Some passkeys sync through a credential provider. Others stay on a specific device such as a hardware security key. This distinction determines what happens when you move to a new device.</p>
+<h2>Check every way back into the account</h2>
+<p>Start with your primary email. Make a list of the accounts that use it for password resets, including your password manager, cloud storage and other services you rely on. Open the security settings from a trusted bookmark or the official app. Check whether the email service supports passkeys and whether it still accepts passwords, text messages or another fallback. Every recovery method is another route into the same account.</p>
+<p>While your original session is still active, add a passkey and test a fresh sign-in through the official site. If your provider supports it, register a second compatible authenticator or save recovery codes in a private place you can reach without the device you are testing. Check what it takes to recover access to the passkey provider itself. For instance, storing your only recovery instructions inside the account you might lose creates a circular dependency.</p>
+<h2>What passkeys leave on your checklist</h2>
+<p>A passkey protects the sign-in it is used for. Someone who already controls an unlocked device, has an active session or can use a weaker recovery route may still gain access. Keep the device updated and locked, review active sessions when a device goes missing, and make sure your recovery email is protected too. Where a service offers no passkey, a unique password and the strongest multifactor option available are a practical next step.</p>
+  <h2>Sources</h2>
+  <ul><li><a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf">NIST SP 800-63B-4, authentication and authenticator management</a></li>
+<li><a href="https://www.w3.org/TR/webauthn-2/">W3C, Web Authentication Level 2</a></li></ul>
+  <p><a href="../editorial-standards#request-a-correction">Request a correction</a></p>
+  <h2>Related reading</h2>
+  <p><a href="location-data-brokers">What location-data brokers can learn from your phone</a></p>
+</article>
+  </main>
+  <footer class="site-footer">
+    <p>Digital Hostage Media</p>
+    <nav aria-label="Publication policies">
+      <a href="../editorial-standards">Editorial standards and corrections</a>
+      <a href="../affiliate-disclosure">Affiliate disclosure</a>
+      <a href="../privacy">Privacy</a>
+    </nav>
+  </footer>
+</body>
+</html>
